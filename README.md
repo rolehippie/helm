@@ -109,7 +109,7 @@ Version of helm docs to install
 #### Default value
 
 ```YAML
-helm_docs_version: 1.15.0
+helm_docs_version: 1.15.1
 ```
 
 ### helm_install_path
