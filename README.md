@@ -49,7 +49,7 @@ Architecture for helm binary
 #### Default value
 
 ```YAML
-helm_core_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+helm_core_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'arm', 'armv6l': 'arm', 'armv7l': 'arm', 'loongarch64': 'loong64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### helm_core_download
@@ -79,7 +79,7 @@ Architecture for helm docs
 #### Default value
 
 ```YAML
-helm_docs_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'x86_64' }}"
+helm_docs_arch: "{{ {'x86_64': 'x86_64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv6l': 'arm6', 'armv7l': 'arm7'}.get(ansible_facts['architecture'], 'x86_64') }}"
 ```
 
 ### helm_docs_download
@@ -129,7 +129,7 @@ Architecture for helm test
 #### Default value
 
 ```YAML
-helm_test_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+helm_test_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv6l': 'armv6'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### helm_test_download
