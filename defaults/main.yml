@@ -1,7 +1,7 @@
 ---
 # @var helm_core_version:description: Version of helm binary to install
 # renovate: datasource=github-releases depName=helm/helm
-helm_core_version: 4.3.2
+helm_core_version: 4.3.3
 
 # @var helm_core_arch:description: Architecture for helm binary
 helm_core_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'arm', 'armv6l': 'arm', 'armv7l': 'arm', 'loongarch64': 'loong64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
