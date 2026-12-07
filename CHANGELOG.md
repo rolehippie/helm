@@ -1,5 +1,31 @@
 # Changelog
 
+## [3.9.0](https://github.com/rolehippie/helm/compare/v3.8.2...v3.9.0) (2026-12-07)
+
+* automated readme update [skip ci] ([b7f8b65](https://github.com/rolehippie/helm/commit/b7f8b65253c1b0eac9eec2fcdc795a4da3f6f560))
+* automated readme update [skip ci] ([ff53785](https://github.com/rolehippie/helm/commit/ff53785bb5044ab45f7848c0000f157cd11a1ede))
+* automated readme update [skip ci] ([32afa10](https://github.com/rolehippie/helm/commit/32afa10033c4eb2ac6396a756726dd6ae9dea743))
+* automated release update [skip ci] ([c8e4fde](https://github.com/rolehippie/helm/commit/c8e4fdee733e7db66c8a231587eb80d5458feb65))
+* automated release update [skip ci] ([cda1de9](https://github.com/rolehippie/helm/commit/cda1de92ea7085de75def118bcbe006b22e3335c))
+
+### Features
+
+* extend arch detection list to all available values ([968877b](https://github.com/rolehippie/helm/commit/968877be3061e75ac103e7b9d29751dee6cf6349))
+
+### Dependencies
+
+* **minor:** update dependency norwoodj/helm-docs to v1.15.0 ([#150](https://github.com/rolehippie/helm/issues/150)) ([f91b06f](https://github.com/rolehippie/helm/commit/f91b06fd6c75534878dd995511d888a311266f70))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#149](https://github.com/rolehippie/helm/issues/149)) ([8482310](https://github.com/rolehippie/helm/commit/84823106e92fcaed7bc40331ca1cce34b157b348))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#145](https://github.com/rolehippie/helm/issues/145)) ([af0456e](https://github.com/rolehippie/helm/commit/af0456ef788a2ba0c3d4bb36351777a4ac0660fd))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#146](https://github.com/rolehippie/helm/issues/146)) ([a2cb8bf](https://github.com/rolehippie/helm/commit/a2cb8bf3aac090656757e179b9e76e043fea0020))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#147](https://github.com/rolehippie/helm/issues/147)) ([6561629](https://github.com/rolehippie/helm/commit/656162990cf8e6630092f516430cbbd988bbcf61))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#153](https://github.com/rolehippie/helm/issues/153)) ([8305d2c](https://github.com/rolehippie/helm/commit/8305d2c92c8830d3996acdf02ae0fc59493625cc))
+* **mise:** update dependency prek to v0.5.12 ([#148](https://github.com/rolehippie/helm/issues/148)) ([d68a1af](https://github.com/rolehippie/helm/commit/d68a1afc2cd4493b4d32fbfc11375d70efa3315c))
+* **mise:** update dependency prek to v0.6.0 ([#152](https://github.com/rolehippie/helm/issues/152)) ([4837e89](https://github.com/rolehippie/helm/commit/4837e89a8da9b3076febbcb3305278cf7e3a0006))
+* **mise:** update dependency prek to v0.6.1 ([#155](https://github.com/rolehippie/helm/issues/155)) ([4f53efd](https://github.com/rolehippie/helm/commit/4f53efd5d81e49970193d8b7b50dff5373df818a))
+* **patch:** update dependency helm/helm to v4.3.3 ([#154](https://github.com/rolehippie/helm/issues/154)) ([f0bc67c](https://github.com/rolehippie/helm/commit/f0bc67cd5dd35de7d13f42135078901f7115ac16))
+* **patch:** update dependency norwoodj/helm-docs to v1.15.1 ([#151](https://github.com/rolehippie/helm/issues/151)) ([ae48aeb](https://github.com/rolehippie/helm/commit/ae48aeb358701cca74419188246366e37ebe9ad3))
+
 ## [3.8.2](https://github.com/rolehippie/helm/compare/v3.8.1...v3.8.2) (2026-11-16)
 
 * automated readme update [skip ci] ([f136aab](https://github.com/rolehippie/helm/commit/f136aab1a8425e6128cc0b3dc1d057df69c5df11))
