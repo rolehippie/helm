@@ -14,7 +14,7 @@ helm_docs_enabled: true
 
 # @var helm_docs_version:description: Version of helm docs to install
 # renovate: datasource=github-releases depName=norwoodj/helm-docs
-helm_docs_version: 1.15.1
+helm_docs_version: 1.16.0
 
 # @var helm_docs_arch:description: Architecture for helm docs
 helm_docs_arch: "{{ {'x86_64': 'x86_64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv6l': 'arm6', 'armv7l': 'arm7'}.get(ansible_facts['architecture'], 'x86_64') }}"
