@@ -1,5 +1,17 @@
 # Changelog
 
+## [3.10.0](https://github.com/rolehippie/helm/compare/v3.9.0...v3.10.0) (2026-12-21)
+
+* automated readme update [skip ci] ([4b78e99](https://github.com/rolehippie/helm/commit/4b78e99b3f541456cbd247de96020ec787ca6a5a))
+* automated readme update [skip ci] ([68297e8](https://github.com/rolehippie/helm/commit/68297e8847385ce4e31efd57c01a23fb2eb5e1c2))
+* automated release update [skip ci] ([ea6bf97](https://github.com/rolehippie/helm/commit/ea6bf978e515d9e331cb315479b9981176ec7f2f))
+
+### Dependencies
+
+* **minor:** update dependency norwoodj/helm-docs to v1.16.0 ([#156](https://github.com/rolehippie/helm/issues/156)) ([7741455](https://github.com/rolehippie/helm/commit/7741455b82e19b97905ec87c6418162b2750c1e2))
+* **mise:** update dependency prek to v0.6.2 ([#158](https://github.com/rolehippie/helm/issues/158)) ([8266986](https://github.com/rolehippie/helm/commit/8266986195c3a1670abc97d1e2ec7b7163506d12))
+* **patch:** update dependency norwoodj/helm-docs to v1.16.1 ([#157](https://github.com/rolehippie/helm/issues/157)) ([992b1da](https://github.com/rolehippie/helm/commit/992b1da3122f97dc7847ae97eab0f00acd8698ed))
+
 ## [3.9.0](https://github.com/rolehippie/helm/compare/v3.8.2...v3.9.0) (2026-12-07)
 
 * automated readme update [skip ci] ([b7f8b65](https://github.com/rolehippie/helm/commit/b7f8b65253c1b0eac9eec2fcdc795a4da3f6f560))
